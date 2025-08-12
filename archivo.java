@@ -5,5 +5,5 @@ public void main (){
 
 //mmmm como que no fucioa esta!!! 
 public void saludo(){
-    return "hola, como estas?";
+    return "hi, how are you?";
 }
