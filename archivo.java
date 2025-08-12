@@ -1,9 +1,9 @@
-//mmmm como que esta tampoco
+//Gracias desarrollador, te quiero mucho
 public void main (){
     system.out.println("hello world");
 }
 
-//mmmm como que no fucioa esta!!! 
+//Funciona para mi 
 public void saludo(){
     return "hi, how are you?";
 }
